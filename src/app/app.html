@@ -1,0 +1,8 @@
+<div class="theme-toggle">
+ <button id="theme-toggle" (click)="toggleTheme()">
+  {{ darkMode ? '☀️ Modo Claro' : '🌙 Modo Oscuro' }}
+</button>
+   
+</div>
+<app-song-list class="col" [songs]="songs" (add)="addSong($event)"></app-song-list>
+<app-playlist-panel class="col" [songs]="playList"  (move)="onMove($event)" (remove)="remove($event)" (clear)="clear()"></app-playlist-panel>

@@ -1,0 +1,20 @@
+<section class="card">
+    <button class="btn outline" (click)="orderAlpha()">
+    Ordenar A–Z
+  </button>
+  
+    <h2 class="sec-title">Canciones</h2>
+
+    <div class="grid-card">
+        <article class="song" *ngFor="let s of songs; trackBy: trackById">
+                <div class="content">
+                    <h3 class="name">{{s.title}}</h3>
+                    <p class="muted">Artista:{{s.artist}}</p>
+                    <div class="row">
+                        <div class="price">{{s.duration}} min</div>
+                        <button class="btn" (click)="addSong(s)" >Agregar Cancion</button>
+                    </div>
+                </div>
+        </article>
+    </div>
+</section>

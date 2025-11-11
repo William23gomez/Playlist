@@ -1,0 +1,72 @@
+#theme-toggle {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  background: linear-gradient(135deg, #ff4f70, #ff7c2a);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff7c2a, #ff4f70);
+}
+
+body {
+  background: #fafafa;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.dark-mode {
+  background: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+/* playlist-panel */
+body.dark-mode .card.cart {
+  background: #1f1f1f !important;
+  color: #f5f5f5 !important;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .items {
+  background: #2a2a2a !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode .artist {
+  background: rgba(255, 79, 112, 0.2) !important;
+  color: #ff9fb2 !important;
+}
+
+body.dark-mode .empty {
+  background: #2b2b2b !important;
+  border-color: #555 !important;
+  color: #bbb !important;
+}
+
+/* song-list */
+body.dark-mode .song {
+  background: #222 !important;
+  border-color: #444 !important;
+  color: #eee !important;
+}
+
+body.dark-mode .sec-title {
+  color: #ff9fb2 !important;
+  border-left-color: #ff4f70 !important;
+}
+
+body.dark-mode .name {
+  color: #ff9fb2 !important;
+}
